@@ -49,8 +49,10 @@ export type Product = {
   description: string
   bullets: string[]
   status: 'Em produção' | 'Em desenvolvimento' | 'Piloto'
-  icon: 'receipt' | 'gauge' | 'boxes' | 'chartPie' | 'fileCheck' | 'calculator' | 'settings'
+  icon: 'receipt' | 'gauge' | 'boxes' | 'chartPie' | 'fileCheck' | 'calculator' | 'settings' | 'package'
   url?: string
+  /** Texto do link do card. Padrão: "Acessar módulo" (ou "Abrir painel" nos subtle). */
+  linkLabel?: string
   /** Card de menor destaque: sem selo de status e sem lista de recursos. */
   subtle?: boolean
 }
@@ -76,7 +78,9 @@ export const products: Product[] = [
     ],
     status: 'Piloto',
     icon: 'fileCheck',
-    url: 'https://apuracao.fbtax.cloud',
+    // Site do produto (landing comercial); o sistema em si fica em apuracao.fbtax.cloud.
+    url: 'https://apuracaoassistida.ia.br',
+    linkLabel: 'Conhecer o produto',
   },
   {
     name: 'FB Simulador',
@@ -122,6 +126,22 @@ export const products: Product[] = [
     status: 'Em produção',
     icon: 'boxes',
     url: 'https://smartpick.fbtax.cloud',
+  },
+  {
+    name: 'Suprimentools',
+    tagline: 'Gestão de estoque e suprimentos pelo celular',
+    description:
+      'Substitui a planilha de almoxarifado por um sistema que toda a equipe usa: catálogo com foto tirada no celular, pedidos como num e-commerce e movimentações sempre com documento e aprovação. Atende obras, indústria, facilities e qualquer operação com estoque.',
+    bullets: [
+      'Pedidos com carrinho, aprovação do almoxarife e baixa automática',
+      'Toda entrada, saída e transferência com documento e histórico auditável',
+      'Cadastro com foto pelo celular, sem app para instalar',
+      'Importação do catálogo por planilha Excel',
+    ],
+    status: 'Em produção',
+    icon: 'package',
+    url: 'https://suprimentools.com',
+    linkLabel: 'Conhecer o produto',
   },
   {
     name: 'FB Controladoria',
@@ -272,7 +292,7 @@ export const plan = {
 export const faq = [
   {
     q: 'Vocês vendem software pronto ou desenvolvem sob medida?',
-    a: 'Os dois. A plataforma FBTax Cloud reúne módulos em produção — FB Apuração, FB Simulador, FB Farol, FB SmartPick — que atendem casos recorrentes, e desenvolvemos módulos específicos quando o processo do cliente exige. A maior parte dos nossos projetos começa com um módulo existente e cresce com o que é próprio daquela operação.',
+    a: 'Os dois. A plataforma FBTax Cloud reúne módulos em produção — FB Apuração, FB Simulador, FB Farol, FB SmartPick e Suprimentools — que atendem casos recorrentes, e desenvolvemos módulos específicos quando o processo do cliente exige. A maior parte dos nossos projetos começa com um módulo existente e cresce com o que é próprio daquela operação.',
   },
   {
     q: 'Integram com qual ERP?',

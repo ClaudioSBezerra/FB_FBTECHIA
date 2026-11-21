@@ -6,6 +6,7 @@ import {
   ExternalLink,
   FileCheck2,
   Gauge,
+  Package,
   Receipt,
   Settings,
 } from 'lucide-react'
@@ -20,6 +21,7 @@ const icons: Record<Product['icon'], LucideIcon> = {
   fileCheck: FileCheck2,
   calculator: Calculator,
   settings: Settings,
+  package: Package,
 }
 
 const statusStyles: Record<Product['status'], string> = {
@@ -127,7 +129,7 @@ export default function Products() {
                     rel="noopener noreferrer"
                     className="stretch-link mt-6 inline-flex items-center gap-1.5 text-sm font-semibold text-primary transition-opacity hover:opacity-80"
                   >
-                    {p.subtle ? 'Abrir painel' : 'Acessar módulo'}
+                    {p.linkLabel ?? (p.subtle ? 'Abrir painel' : 'Acessar módulo')}
                     <ExternalLink size={14} aria-hidden="true" />
                   </a>
                 )}
