@@ -37,7 +37,7 @@ export const hero = {
 // confirme que o dado continua verdadeiro — é a parte do site que mais
 // rápido envelhece.
 export const stats = [
-  { value: '5', label: 'módulos próprios em operação' },
+  { value: '6', label: 'módulos próprios em operação' },
   { value: '3', label: 'ERPs integrados: Winthor, Oracle e SAP' },
   { value: '9', label: 'centros de distribuição atendidos' },
   { value: '2026', label: 'prontos para a Reforma Tributária' },
