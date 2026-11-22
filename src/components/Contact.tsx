@@ -1,5 +1,7 @@
-import { Mail, MapPin, MessageCircle } from 'lucide-react'
-import { contact, finalCta } from '@/data/site'
+import { Instagram, Mail, MapPin, MessageCircle, Youtube } from 'lucide-react'
+import { contact, finalCta, social } from '@/data/site'
+
+const socialIcons = { youtube: Youtube, instagram: Instagram }
 
 export default function Contact() {
   return (
@@ -21,7 +23,7 @@ export default function Contact() {
               className="btn-primary w-full sm:w-auto"
             >
               <MessageCircle size={18} aria-hidden="true" />
-              Chamar no WhatsApp
+              WhatsApp {contact.phone}
             </a>
             <a href={`mailto:${contact.email}`} className="btn-ghost w-full sm:w-auto">
               <Mail size={18} aria-hidden="true" />
@@ -29,9 +31,30 @@ export default function Contact() {
             </a>
           </div>
 
+          <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
+            {social.map((s) => {
+              const Icon = socialIcons[s.icon]
+              return (
+                <a
+                  key={s.url}
+                  href={s.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 rounded-lg border border-white/10 px-4 py-2 text-sm text-muted-foreground transition-colors hover:border-primary/60 hover:text-primary"
+                >
+                  <Icon size={16} aria-hidden="true" />
+                  {s.label} {s.handle}
+                </a>
+              )
+            })}
+          </div>
+
           <p className="mt-8 inline-flex items-center gap-2 text-sm text-muted-foreground">
             <MapPin size={15} aria-hidden="true" />
             {contact.city}
+          </p>
+          <p className="mt-2 text-xs text-muted-foreground">
+            {contact.legalName} · CNPJ {contact.cnpj} · {contact.site}
           </p>
         </div>
       </div>

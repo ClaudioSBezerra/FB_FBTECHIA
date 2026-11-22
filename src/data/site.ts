@@ -6,13 +6,21 @@
 
 export const contact = {
   email: 'contato@fbtechia.com',
-  phone: '(62) 99848-3451',
-  phoneRaw: '5562998483451',
+  // Mesmo contato comercial da landing apuracaoassistida.ia.br
+  phone: '(62) 98346-2443',
+  phoneRaw: '5562983462443',
   whatsapp:
-    'https://wa.me/5562998483451?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20FBTECHIA%20e%20quero%20saber%20mais.',
+    'https://wa.me/5562983462443?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20FBTECHIA%20e%20quero%20saber%20mais.',
   city: 'Goiânia, GO — Brasil',
   legalName: 'FBTECHIA',
+  cnpj: '38.149.716/0001-28',
+  site: 'www.fbtechia.com',
 }
+
+export const social = [
+  { label: 'YouTube', handle: '@FbTechIA', url: 'https://www.youtube.com/@FbTechIA', icon: 'youtube' as const },
+  { label: 'Instagram', handle: '@fbtechia', url: 'https://www.instagram.com/fbtechia/', icon: 'instagram' as const },
+]
 
 export const nav = [
   { label: 'Soluções', href: '#solucoes' },
