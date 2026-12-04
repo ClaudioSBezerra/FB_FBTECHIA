@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { Menu, X } from 'lucide-react'
+import { LogIn, Menu, X } from 'lucide-react'
 import Logo from './Logo'
 import { adminUrl, nav } from '@/data/site'
 
@@ -28,6 +28,19 @@ export default function Header() {
         scrolled ? 'glass shadow-lg shadow-black/20' : 'border-b border-transparent'
       }`}
     >
+      {/* Faixa do topo: acesso da equipe ao administrativo (FB_FBTAX_CLOUD). */}
+      <div className="border-b border-white/5">
+        <div className="container flex h-8 items-center justify-end">
+          <a
+            href={adminUrl}
+            className="inline-flex items-center gap-1.5 text-xs font-medium text-muted-foreground transition-colors hover:text-primary"
+          >
+            <LogIn size={13} aria-hidden="true" />
+            Administrativo FbTech
+          </a>
+        </div>
+      </div>
+
       <div className="container flex h-16 items-center justify-between gap-6">
         <Logo />
 
@@ -43,13 +56,7 @@ export default function Header() {
           ))}
         </nav>
 
-        <div className="hidden items-center gap-5 lg:flex">
-          <a
-            href={adminUrl}
-            className="text-sm font-medium text-muted-foreground transition-colors hover:text-foreground"
-          >
-            Entrar
-          </a>
+        <div className="hidden lg:block">
           <a href="#contato" className="btn-primary !px-5 !py-2.5 text-sm">
             Falar com especialista
           </a>
@@ -79,13 +86,6 @@ export default function Header() {
                 {item.label}
               </a>
             ))}
-            <a
-              href={adminUrl}
-              onClick={() => setOpen(false)}
-              className="rounded-lg px-3 py-3 text-sm font-medium text-muted-foreground transition-colors hover:bg-white/5 hover:text-foreground"
-            >
-              Entrar
-            </a>
             <a
               href="#contato"
               onClick={() => setOpen(false)}
