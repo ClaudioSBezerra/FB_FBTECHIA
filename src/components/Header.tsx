@@ -28,19 +28,6 @@ export default function Header() {
         scrolled ? 'glass shadow-lg shadow-black/20' : 'border-b border-transparent'
       }`}
     >
-      {/* Faixa do topo: acesso da equipe ao administrativo (FB_FBTAX_CLOUD). */}
-      <div className="border-b border-white/5">
-        <div className="container flex h-8 items-center justify-end">
-          <a
-            href={adminUrl}
-            className="inline-flex items-center gap-1.5 text-xs font-medium text-muted-foreground transition-colors hover:text-primary"
-          >
-            <LogIn size={13} aria-hidden="true" />
-            Administrativo FbTech
-          </a>
-        </div>
-      </div>
-
       <div className="container flex h-16 items-center justify-between gap-6">
         <Logo />
 
@@ -56,9 +43,17 @@ export default function Header() {
           ))}
         </nav>
 
-        <div className="hidden lg:block">
-          <a href="#contato" className="btn-primary !px-5 !py-2.5 text-sm">
+        <div className="hidden flex-col items-center gap-1 lg:flex">
+          <a href="#contato" className="btn-primary !px-5 !py-2 text-sm">
             Falar com especialista
+          </a>
+          {/* Acesso da equipe ao administrativo (FB_FBTAX_CLOUD). */}
+          <a
+            href={adminUrl}
+            className="inline-flex items-center gap-1 text-[11px] font-medium leading-none text-muted-foreground transition-colors hover:text-primary"
+          >
+            <LogIn size={11} aria-hidden="true" />
+            Administrativo FbTech
           </a>
         </div>
 
@@ -92,6 +87,14 @@ export default function Header() {
               className="btn-primary mt-3 w-full text-sm"
             >
               Falar com especialista
+            </a>
+            <a
+              href={adminUrl}
+              onClick={() => setOpen(false)}
+              className="mt-2 inline-flex items-center justify-center gap-1.5 py-2 text-xs font-medium text-muted-foreground transition-colors hover:text-primary"
+            >
+              <LogIn size={13} aria-hidden="true" />
+              Administrativo FbTech
             </a>
           </nav>
         </div>
