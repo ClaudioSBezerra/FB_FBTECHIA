@@ -14,7 +14,7 @@ export const contact = {
   city: 'Goiânia, GO — Brasil',
   legalName: 'FBTECHIA',
   cnpj: '38.149.716/0001-28',
-  site: 'www.fbtechia.com',
+  site: 'fbtech.ia.br',
 }
 
 export const social = [

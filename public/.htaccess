@@ -11,9 +11,10 @@
   RewriteCond %{HTTPS} !=on
   RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [R=301,L]
 
-  # www.fbtechia.com -> fbtechia.com
-  RewriteCond %{HTTP_HOST} ^www\.fbtechia\.com$ [NC]
-  RewriteRule ^(.*)$ https://fbtechia.com/$1 [R=301,L]
+  # Domínio canônico: fbtech.ia.br. www.fbtech.ia.br e o domínio antigo
+  # (fbtechia.com / www.fbtechia.com) redirecionam para ele.
+  RewriteCond %{HTTP_HOST} !^fbtech\.ia\.br$ [NC]
+  RewriteRule ^(.*)$ https://fbtech.ia.br/$1 [R=301,L]
 
   # SPA fallback: qualquer rota que não seja arquivo/diretório real serve o
   # index.html. Hoje a landing é uma página só, mas isso deixa pronto para

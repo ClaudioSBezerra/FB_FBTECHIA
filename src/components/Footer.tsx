@@ -19,7 +19,7 @@ export default function Footer() {
             <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
               {contact.legalName} · CNPJ {contact.cnpj}
               <br />
-              <a href="https://www.fbtechia.com" className="transition-colors hover:text-primary">
+              <a href="https://fbtech.ia.br" className="transition-colors hover:text-primary">
                 {contact.site}
               </a>
             </p>
