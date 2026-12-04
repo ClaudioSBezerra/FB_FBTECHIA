@@ -1,0 +1,2 @@
+# Arquivos que não devem ser publicados no Cloudflare (o .htaccess só serve na Hostinger).
+.htaccess
