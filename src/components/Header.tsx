@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Menu, X } from 'lucide-react'
 import Logo from './Logo'
-import { nav } from '@/data/site'
+import { adminUrl, nav } from '@/data/site'
 
 export default function Header() {
   const [scrolled, setScrolled] = useState(false)
@@ -43,7 +43,13 @@ export default function Header() {
           ))}
         </nav>
 
-        <div className="hidden lg:block">
+        <div className="hidden items-center gap-5 lg:flex">
+          <a
+            href={adminUrl}
+            className="text-sm font-medium text-muted-foreground transition-colors hover:text-foreground"
+          >
+            Entrar
+          </a>
           <a href="#contato" className="btn-primary !px-5 !py-2.5 text-sm">
             Falar com especialista
           </a>
@@ -73,6 +79,13 @@ export default function Header() {
                 {item.label}
               </a>
             ))}
+            <a
+              href={adminUrl}
+              onClick={() => setOpen(false)}
+              className="rounded-lg px-3 py-3 text-sm font-medium text-muted-foreground transition-colors hover:bg-white/5 hover:text-foreground"
+            >
+              Entrar
+            </a>
             <a
               href="#contato"
               onClick={() => setOpen(false)}

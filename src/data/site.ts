@@ -17,6 +17,9 @@ export const contact = {
   site: 'fbtech.ia.br',
 }
 
+// Administrativo da FBTECHIA (sistema FB_FBTAX_CLOUD): login da equipe.
+export const adminUrl = 'https://app.fbtech.ia.br'
+
 export const social = [
   { label: 'YouTube', handle: '@FbTechIA', url: 'https://www.youtube.com/@FbTechIA', icon: 'youtube' as const },
   { label: 'Instagram', handle: '@fbtechia', url: 'https://www.instagram.com/fbtechia/', icon: 'instagram' as const },
@@ -118,7 +121,7 @@ export const products: Product[] = [
     ],
     status: 'Em produção',
     icon: 'gauge',
-    url: 'https://farol.fbtax.cloud',
+    url: 'https://faroljc.fbtech.ia.br',
   },
   {
     name: 'FB SmartPick',
@@ -133,7 +136,7 @@ export const products: Product[] = [
     ],
     status: 'Em produção',
     icon: 'boxes',
-    url: 'https://smartpick.fbtax.cloud',
+    url: 'https://smartpick.fbtech.ia.br',
   },
   {
     name: 'Suprimentools',
