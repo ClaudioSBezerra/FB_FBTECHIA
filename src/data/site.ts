@@ -72,7 +72,7 @@ export type Product = {
 // duplicava o que os módulos já dizem — virou o guarda-chuva da seção.
 export const platform = {
   name: 'FBTax Cloud',
-  url: 'https://www.fbtax.cloud',
+  url: 'https://app.fbtech.ia.br',
 }
 
 export const products: Product[] = [
@@ -89,7 +89,7 @@ export const products: Product[] = [
     ],
     status: 'Piloto',
     icon: 'fileCheck',
-    // Site do produto (landing comercial); o sistema em si fica em apuracao.fbtax.cloud.
+    // Site do produto (landing comercial); o sistema em si fica em apuracao.fbtech.ia.br.
     url: 'https://apuracaoassistida.ia.br',
     linkLabel: 'Conhecer o produto',
   },
@@ -106,7 +106,7 @@ export const products: Product[] = [
     ],
     status: 'Em produção',
     icon: 'calculator',
-    url: 'https://simulador.fbtax.cloud',
+    url: 'https://simulador.fbtech.ia.br',
   },
   {
     name: 'FB Farol',
@@ -176,7 +176,7 @@ export const products: Product[] = [
     bullets: [],
     status: 'Em produção',
     icon: 'settings',
-    url: 'https://www.fbtax.cloud/admin',
+    url: 'https://app.fbtech.ia.br/admin',
     subtle: true,
   },
 ]
