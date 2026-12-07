@@ -71,7 +71,7 @@ export type Product = {
 // A plataforma que hospeda os módulos. Deixou de ser um card próprio porque
 // duplicava o que os módulos já dizem — virou o guarda-chuva da seção.
 export const platform = {
-  name: 'FBTax Cloud',
+  name: 'FbTech',
   url: 'https://app.fbtech.ia.br',
 }
 
@@ -303,7 +303,7 @@ export const plan = {
 export const faq = [
   {
     q: 'Vocês vendem software pronto ou desenvolvem sob medida?',
-    a: 'Os dois. A plataforma FBTax Cloud reúne módulos em produção — FB Apuração, FB Simulador, FB Farol, FB SmartPick e Suprimentools — que atendem casos recorrentes, e desenvolvemos módulos específicos quando o processo do cliente exige. A maior parte dos nossos projetos começa com um módulo existente e cresce com o que é próprio daquela operação.',
+    a: 'Os dois. A plataforma FbTech reúne módulos em produção — FB Apuração, FB Simulador, FB Farol, FB SmartPick e Suprimentools — que atendem casos recorrentes, e desenvolvemos módulos específicos quando o processo do cliente exige. A maior parte dos nossos projetos começa com um módulo existente e cresce com o que é próprio daquela operação.',
   },
   {
     q: 'Integram com qual ERP?',
