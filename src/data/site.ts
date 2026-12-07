@@ -5,7 +5,7 @@
  */
 
 export const contact = {
-  email: 'contato@fbtechia.com',
+  email: 'contato@fbtech.ia.br',
   // Mesmo contato comercial da landing apuracaoassistida.ia.br
   phone: '(62) 98346-2443',
   phoneRaw: '5562983462443',
