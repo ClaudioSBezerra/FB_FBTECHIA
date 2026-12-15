@@ -28,32 +28,35 @@ export default function Header() {
         scrolled ? 'glass shadow-lg shadow-black/20' : 'border-b border-transparent'
       }`}
     >
-      <div className="container flex h-16 items-center justify-between gap-6">
+      <div className="container flex h-16 items-center justify-between gap-4 xl:gap-6">
         <Logo />
 
-        <nav className="hidden items-center gap-7 lg:flex" aria-label="Navegação principal">
+        <nav className="hidden items-center gap-3 lg:flex xl:gap-6" aria-label="Navegação principal">
           {nav.map((item) => (
             <a
               key={item.href}
               href={item.href}
-              className="text-sm font-medium text-muted-foreground transition-colors hover:text-foreground"
+              className="whitespace-nowrap text-sm font-medium text-muted-foreground transition-colors hover:text-foreground"
             >
               {item.label}
             </a>
           ))}
-        </nav>
-
-        <div className="hidden flex-col items-center gap-1 lg:flex">
-          <a href="#contato" className="btn-primary !px-5 !py-2 text-sm">
-            Falar com especialista
-          </a>
-          {/* Acesso da equipe ao administrativo (FB_FBTAX_CLOUD). */}
+          {/* Acesso da equipe ao administrativo (FB_FBTAX_CLOUD), logo depois do Portfólio. */}
           <a
             href={adminUrl}
-            className="inline-flex items-center gap-1 text-[11px] font-medium leading-none text-muted-foreground transition-colors hover:text-primary"
+            title="Administrativo FbTech"
+            aria-label="Administrativo FbTech"
+            className="inline-flex items-center gap-1.5 whitespace-nowrap text-sm font-medium text-muted-foreground transition-colors hover:text-foreground"
           >
-            <LogIn size={11} aria-hidden="true" />
-            Administrativo FbTech
+            <LogIn size={14} aria-hidden="true" />
+            {/* Em telas médias só o ícone, para o menu caber numa linha. */}
+            <span className="hidden xl:inline">Administrativo</span>
+          </a>
+        </nav>
+
+        <div className="hidden lg:flex">
+          <a href="#contato" className="btn-primary whitespace-nowrap !px-5 !py-2 text-sm">
+            Falar com especialista
           </a>
         </div>
 
@@ -82,19 +85,19 @@ export default function Header() {
               </a>
             ))}
             <a
+              href={adminUrl}
+              onClick={() => setOpen(false)}
+              className="inline-flex items-center gap-1.5 rounded-lg px-3 py-3 text-sm font-medium text-muted-foreground transition-colors hover:bg-white/5 hover:text-foreground"
+            >
+              <LogIn size={14} aria-hidden="true" />
+              Administrativo
+            </a>
+            <a
               href="#contato"
               onClick={() => setOpen(false)}
               className="btn-primary mt-3 w-full text-sm"
             >
               Falar com especialista
-            </a>
-            <a
-              href={adminUrl}
-              onClick={() => setOpen(false)}
-              className="mt-2 inline-flex items-center justify-center gap-1.5 py-2 text-xs font-medium text-muted-foreground transition-colors hover:text-primary"
-            >
-              <LogIn size={13} aria-hidden="true" />
-              Administrativo FbTech
             </a>
           </nav>
         </div>
