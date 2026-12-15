@@ -14,7 +14,7 @@ Landing de página única, dark-only, construída com o mesmo design system
 | UI | React 18 + TypeScript |
 | Estilo | Tailwind CSS 3 com tokens HSL |
 | Ícones | lucide-react |
-| Hospedagem | Hostinger (hospedagem compartilhada, arquivos estáticos) |
+| Hospedagem | Cloudflare Workers (arquivos estáticos de `dist/`, ver `wrangler.jsonc`); DNS na Cloudflare |
 
 ## Rodar localmente
 
@@ -67,13 +67,15 @@ deploy/
 
 ## Deploy
 
-**No ar em https://fbtechia.com desde 06/08/2026.**
+**No ar em https://fbtech.ia.br**, publicado pela **Cloudflare** (Workers Builds, worker
+`fb-fbtechia`): cada push no `main` faz o build (`npm run build`) e publica `dist/` sozinho.
+Não há upload manual. `www.fbtech.ia.br` e `fbtechia.com` redirecionam para `fbtech.ia.br`.
 
-Passo a passo completo em **[docs/DEPLOY-HOSTINGER.md](docs/DEPLOY-HOSTINGER.md)**,
-com o que deu errado no primeiro deploy e como o domínio antigo foi tratado.
+O e-mail do domínio continua na Hostinger; os registros MX, SPF, DKIM e DMARC ficam no DNS da
+Cloudflare (detalhes em `FB_FBTAX_CLOUD/docs/comercial-crm.md`).
 
-Resumo: `npm run build` → subir o **conteúdo** de `dist/` para o `public_html`
-do fbtechia.com, com o `.htaccess` junto. O SSL a Hostinger emite sozinha.
+Histórico: até a mudança para a Cloudflare o site ficava na hospedagem da Hostinger, em fbtechia.com
+(guia antigo em [docs/DEPLOY-HOSTINGER.md](docs/DEPLOY-HOSTINGER.md)).
 
 O `fortesbezerra.com.br` foi desligado (sem redirect 301) mantendo domínio e
 e-mail ativos — ver seção 6 do guia.
