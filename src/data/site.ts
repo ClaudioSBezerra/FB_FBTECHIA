@@ -199,7 +199,7 @@ export const clients: Client[] = [
     domain: 'jcdistribuicao.com.br',
     scopeLabel: 'Operação completa',
     description:
-      'Atendida ponta a ponta: fiscal, força de vendas, centro de distribuição e controladoria rodam sobre plataformas nossas, integradas ao ERP que a operação já usava.',
+      'Atendida ponta a ponta: fiscal, força de vendas, centro de distribuição e controladoria rodam sobre plataformas nossas, integradas ao ERP que a operação já usava. O FB SmartPick foi implantado em 2 meses e melhorou muito a operação de picking; agora o FB Farol está sendo configurado junto com o IOVENDAS, no mesmo aparelho do RCA.',
     solutions: [
       'FB Farol',
       'FB SmartPick',
